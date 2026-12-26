@@ -1,0 +1,19 @@
+[package]
+name = "neon-island"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts"] }
+rodio = { version = "0.19", default-features = false, features = ["symphonia-all"] }
+lofty = "0.21"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+walkdir = "2"
+rfd = "0.15"
+dirs = "5"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
